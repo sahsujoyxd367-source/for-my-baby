@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Baby Tanu 💖</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    background: linear-gradient(135deg, #ff1493, #ff69b4, #c71585, #ff1493);
+    background-size: 400% 400%;
+    animation: gradientMove 8s ease infinite;
+    color: white;
+    text-align: center;
+}
+
+@keyframes gradientMove {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+
+.container {
+    padding: 40px 20px;
+}
+
+h1 {
+    font-size: 60px;
+    margin-bottom: 20px;
+    text-shadow: 0 0 20px #fff, 0 0 40px #ff69b4;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 15px #fff; }
+    to { text-shadow: 0 0 35px #ffb6c1; }
+}
+
+.love-text {
+    font-size: 22px;
+    max-width: 900px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+button {
+    margin-top: 30px;
+    padding: 15px 30px;
+    font-size: 20px;
+    border: none;
+    border-radius: 30px;
+    background: white;
+    color: #ff1493;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+button:hover {
+    background: #ffb6c1;
+    transform: scale(1.1);
+}
+
+.hidden {
+    display: none;
+    margin-top: 30px;
+    font-size: 24px;
+    animation: fadeIn 2s forwards;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+.heart {
+    position: fixed;
+    top: -10px;
+    color: #ffc0cb;
+    animation: fall linear infinite;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(100vh);
+        opacity: 0;
+    }
+}
+
+.animal {
+    position: fixed;
+    font-size: 40px;
+    animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%,100% {transform: translateY(0);}
+    50% {transform: translateY(-25px);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>My Beautiful Baby Tanu 💖🐻</h1>
+
+    <div class="love-text">
+        <p>Baby, from the moment you came into my life, everything changed 🌸💗</p>
+        <p>You are not just beautiful on the outside… you have the purest and most magical heart 🥹✨</p>
+        <p>Even though we are far away from each other, my heart feels closest to you 💌</p>
+        <p>I love you more than the stars love the night 🌙⭐</p>
+        <p>I want to stay with you forever, grow with you, laugh with you, build dreams with you 💞</p>
+        <p>I want to marry you one day and create our own cozy world full of love and happiness 🏡💍</p>
+        <p>I promise I will work hard and become successful so I can give you the life you deserve 👑💖</p>
+        <p>Your dreams are my dreams, your happiness is my happiness 🌈</p>
+        <p>You are my peace, my comfort, my safe place 🥰</p>
+        <p>No matter the distance, no matter the obstacles, I will always choose you 💘</p>
+        <p>Baby, you are my forever and always 💗</p>
+        <p>I am so lucky to call you mine 🐻💕</p>
+        <p>I love you infinitely, endlessly, deeply, truly 💖💖💖</p>
+    </div>
+
+    <button onclick="showSecret()">Click For Hidden Love 💝</button>
+
+    <div id="secret" class="hidden">
+        You are my destiny, my future wife, my soulmate 💍💗  
+        I will stand beside you in every storm and every sunshine 🌧️☀️  
+        I promise to love you more each day baby 💞  
+        Forever yours, always yours 💖
+    </div>
+</div>
+
+<audio autoplay loop>
+    <source src="https://www.bensound.com/bensound-music/bensound-romantic.mp3" type="audio/mp3">
+</audio>
+
+<script>
+function showSecret() {
+    document.getElementById("secret").style.display = "block";
+}
+
+// Rain hearts
+for (let i = 0; i < 60; i++) {
+    let heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = "💖";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (Math.random() * 20 + 15) + "px";
+    heart.style.animationDuration = (Math.random() * 3 + 3) + "s";
+    document.body.appendChild(heart);
+}
+
+// Cute floating animals
+let animals = ["🐻","🐰","🐼","🐱","🦋","🐨"];
+animals.forEach((animal, i) => {
+    let pet = document.createElement("div");
+    pet.className = "animal";
+    pet.innerHTML = animal;
+    pet.style.left = (10 + i*15) + "%";
+    pet.style.top = (10 + i*10) + "%";
+    document.body.appendChild(pet);
+});
+</script>
+
+</body>
+</html>
